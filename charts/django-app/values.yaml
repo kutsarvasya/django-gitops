@@ -1,6 +1,6 @@
 image:
   repository: "552808407612.dkr.ecr.eu-central-1.amazonaws.com/lesson-8-9-ecr"
-  tag: '0da7e1b72b57-2'
+  tag: 'fe280ac3456d-3'
 
 containerPort: 8000
 
