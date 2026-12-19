@@ -1,6 +1,6 @@
 image:
-  repository: "552808407612.dkr.ecr.eu-central-1.amazonaws.com/lesson-8-9-ecr"
-  tag: 'fe280ac3456d-3'
+  repository: "final-project-django"
+  tag: "local"
 
 containerPort: 8000
 
@@ -11,8 +11,8 @@ service:
 config:
   DJANGO_DEBUG: "false"
   DJANGO_ALLOWED_HOSTS: "localhost,127.0.0.1"
-  POSTGRES_DB: "django_db"
-  POSTGRES_USER: "django_user"
+  POSTGRES_PORT: "5432"
+  POSTGRES_SSLMODE: "verify-full"
 
 existingSecret: django-app-secrets
 
@@ -21,7 +21,8 @@ resources:
     cpu: 100m
     memory: 128Mi
   limits:
-    memory: 256Mi
+    cpu: 500m
+    memory: 384Mi
 
 autoscaling:
   minReplicas: 2

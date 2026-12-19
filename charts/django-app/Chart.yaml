@@ -1,6 +1,15 @@
 apiVersion: v2
 name: django-app
-description: Django application deployed via Jenkins and Argo CD
+description: Django application for the AWS DevOps final project
 type: application
-version: 0.1.0
-appVersion: "v2"
+version: 1.0.0
+appVersion: "1.0.0"
+
+maintainers:
+  - name: Vasyl Kutsar
+
+keywords:
+  - django
+  - kubernetes
+  - aws
+  - gitops
